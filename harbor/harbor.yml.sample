@@ -1,0 +1,14 @@
+
+# Minimal Harbor config (sample). Copy to $HARBOR_DIR/harbor/harbor.yml and edit.
+
+hostname: yourdomain.com
+
+http:
+  port: 80
+
+https:
+  port: 443
+  certificate: /etc/letsencrypt/live/yourdomain.com/fullchain.pem
+  private_key: /etc/letsencrypt/live/yourdomain.com/privkey.pem
+
+harbor_admin_password: ChangeThisStrongPassword

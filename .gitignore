@@ -1,0 +1,18 @@
+
+# env & secrets
+.env
+*.token
+
+# certs (paths are system-level; ignore here just in case)
+*.pem
+*.crt
+*.key
+
+# archives
+*.tgz
+*.tar.gz
+*.zip
+
+# macOS/Linux junk
+.DS_Store
+Thumbs.db
